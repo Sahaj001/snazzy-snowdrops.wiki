@@ -375,17 +375,4 @@ All the game state will be stored in game engine / world object, i.e everything 
 
 ## Event management
 User event will be captured by the ViewBridge, passed to the event bus (queue) and then our game engine can poll the queue and handle the event, i.e updating the game state.
-
-```py
-from pyodide import js
-
-class ViewBridge:
-   def get_input_events(self):
-       events = js.getIputEvent(); 
-       self.queue.push(events)
-
-class Engine:
-   def poll(self):
-      while self.queue != null :
-         # get the event and call the world object to update the state
-```
+For more info on this Event Management, refer this page - https://github.com/Sahaj001/snazzy-snowdrops/wiki/Event-management
