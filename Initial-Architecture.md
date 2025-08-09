@@ -339,7 +339,7 @@ classDiagram
 
     Purpose: Represents a single tile’s properties.
 
-##Entities
+## Entities
 `Entity (abstract)`
 
     Purpose: Base for all in-world entities with position and behavior.
